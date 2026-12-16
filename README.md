@@ -1,21 +1,23 @@
 # N-Player
 
-Reproductor de música para Android, construido con Kotlin y Jetpack Compose. N-Player combina reproducción local, una interfaz moderna y controles pensados para una experiencia fluida.
+Reproductor de música para Android, desarrollado con Kotlin y Jetpack Compose. N-Player combina reproducción local, una interfaz moderna y controles pensados para una experiencia fluida en el día a día.
 
 ## Capturas
 
-| Inicio | Reproduciendo |
+| Inicio | Reproducción |
 |---|---|
-| ![Inicio](docs/evidence/spotify/01_home.png) | ![Now Playing](docs/evidence/spotify/05_nowplaying.png) |
+| ![Pantalla de inicio de N-Player](docs/screenshots/home.png) | ![Pantalla de reproducción de N-Player](docs/screenshots/now-playing.png) |
 
 ## Características
 
 - Reproducción de música local en Android
-- Interfaz moderna con Jetpack Compose / Material 3
+- Interfaz moderna con Jetpack Compose y Material 3
 - Motor de reproducción con Media3 / ExoPlayer
-- Cola, biblioteca, búsqueda y pantalla de reproducción
+- Pantallas de biblioteca, búsqueda y reproducción
+- Cola de reproducción y controles multimedia
 - Ecualizador, temporizador de sueño y control de velocidad
-- Base local con Room y arquitectura con Hilt
+- Persistencia local con Room y DataStore
+- Inyección de dependencias con Hilt
 
 ## Stack
 
@@ -27,20 +29,20 @@ Reproductor de música para Android, construido con Kotlin y Jetpack Compose. N-
 - **Imágenes/color:** Coil, Palette
 - **Build:** Gradle Kotlin DSL
 
-## Estructura
+## Estructura del proyecto
 
 ```text
-app/      Código principal Android
-docs/     Evidencia visual y documentación
+app/      Código principal de la app Android
+docs/     Capturas y documentación
 gradle/   Catálogo de versiones y wrapper
 tools/    Utilidades de apoyo
 ```
 
-## Desarrollo
+## Desarrollo local
 
 1. Abre el proyecto en Android Studio.
 2. Sincroniza Gradle.
-3. Si quieres habilitar Jamendo, agrega en `local.properties`:
+3. (Opcional) Si quieres habilitar Jamendo, agrega en `local.properties`:
 
    ```properties
    jamendo.clientId=TU_CLIENT_ID
@@ -50,7 +52,7 @@ tools/    Utilidades de apoyo
 
 ## Estado
 
-Proyecto en evolución. Este repositorio reemplaza el antiguo `MiMusica` y concentra el desarrollo actual de N-Player.
+Proyecto en evolución. Este repositorio concentra el desarrollo actual de N-Player.
 
 ## Autor
 
